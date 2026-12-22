@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vincent Del Vecchio — Backend Software Engineer</title>
+<meta name="description" content="Florida backend engineer specializing in PHP, SQL and legacy modernization. Explore my Florida DEP case study, interactive Node.js demo and C++ projects.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<header><nav class="wrap" aria-label="Portfolio">
+<a class="brand" href="#top">VDV<span>.</span></a>
+<a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+</nav></header>
+<main>
+<div class="hero"><div class="wrap">
+<p class="label">Backend software engineer</p>
+<h1>Vincent<br>Del Vecchio</h1>
+<p class="intro">I modernize legacy web applications and build reporting tools with PHP and SQL. I spent over two years doing both at the Florida Department of Environmental Protection.</p>
+<div class="links"><a class="btn" href="#experience">View case study ↓</a><a href="https://dvecc-memory-timeline.onrender.com/">Try Memory Timeline →</a></div>
+</div></div>
+<section class="wrap" id="experience">
+<h2>Experience</h2>
+<div class="split">
+<div><p class="label">Sep 2023 — Apr 2026</p>
+<h3>Florida Department of Environmental Protection</h3>
+<p>Application Systems Programmer</p>
+<small>PHP · CodeIgniter MVC · SQL · PL/SQL<br>Java · Spring · JavaScript</small></div>
+<div><h3>Moving WACS reports from Classic ASP to PHP</h3>
+<p>Users needed the same solid waste facility reports in the browser and in Excel after the migration. I rebuilt the report forms in CodeIgniter, validated filter selections on the server and used bound parameters for SQL queries.</p>
+<p>I ran the old and new reports side by side and compared their Excel exports to catch differences in the data.</p>
+<details><summary>How I handled notification failures</summary><p>One email field error could stop a whole batch of notifications. I changed the exception handling in a 2,000+ line PL/SQL package so the remaining notifications could continue. I also added database error logging and daily email reports for supervisors.</p></details>
+<a href="https://github.com/DVecc/DVecc/blob/HEAD/docs/dep-modernization.md">Read the full DEP case study →</a></div>
+</div></section>
+<section class="wrap" id="projects">
+<h2>Selected projects</h2>
+<article class="split featured">
+<div><p class="label">Node.js · Express · SQLite · Sharp</p>
+<h3>Memory Timeline</h3>
+<p>A searchable photo journal. Choose <strong>Try editing</strong> to upload a sample image, change a caption or reset your own 15-minute session.</p>
+<p>The API saves photos and captions in one transaction. If two tabs edit the same entry, the server rejects the stale edit with HTTP 409. Sharp creates WebP thumbnails and removes embedded GPS metadata.</p>
+<div class="links"><a class="btn" href="https://dvecc-memory-timeline.onrender.com/">Launch demo →</a><a href="https://github.com/DVecc/memory-timeline">Source →</a><a href="https://github.com/DVecc/memory-timeline/blob/HEAD/docs/api.md">API →</a></div>
+<small>Use sample photos only. The demo may take a minute to wake up.</small></div>
+<img src="timeline.webp" alt="Memory Timeline sample gallery with dated landscape images and search controls" width="1000" height="933">
+</article>
+<div class="pair">
+<article><img src="pong.jpg" alt="Pong running in the CHIP-8 emulator" width="802" height="632">
+<p class="label">C++17 · Vulkan · Win32</p><h3>CHIP-8 Emulator</h3>
+<p>I wrote a Windows emulator that runs CHIP-8 instructions, displays a 64 × 32 framebuffer as a Vulkan texture and maps keyboard input to the original hexadecimal keypad.</p>
+<div class="links"><a href="https://github.com/DVecc/Chip8Emulator/blob/main/docs/media/pong-gameplay.gif">Watch gameplay →</a><a href="https://github.com/DVecc/Chip8Emulator">Source &amp; tests →</a></div></article>
+<article><img src="bench.png" alt="A 3D workbench rendered in OpenGL" width="797" height="599">
+<p class="label">C++ · OpenGL</p><h3>Witch’s Workbench</h3>
+<p>I recreated a staged photograph as a 3D scene. Move the camera around the workbench and switch between perspective and orthographic projections to see how depth changes.</p>
+<a href="https://github.com/DVecc/3D-Rendering-of-a-Witches-Workbench-Using-OpenGL">Source &amp; controls →</a></article>
+</div></section>
+<section class="wrap split" id="contact"><div><h2>Get in touch</h2><p>Based in Florida. Open to remote backend and application modernization roles across the U.S.</p>
+<div class="links"><a class="btn" href="mailto:vincent.delvecchio@dvecc.simplelogin.com">Email me →</a><a href="https://linkedin.com/in/dvecc">LinkedIn →</a><a href="https://github.com/DVecc">GitHub →</a></div></div>
+<div><p class="label">Education</p><h3>B.S. in Computer Science</h3><p>Southern New Hampshire University<br>Magna cum laude · 2023</p></div></section>
+</main>
+<footer class="wrap"><small>Moon over Earth · <a href="https://commons.wikimedia.org/wiki/File:Moon_on_earth_horizon.jpg">Leroy Chiao / NASA</a> · Public domain</small><a href="#top">Back to top ↑</a></footer>
+</body></html>
